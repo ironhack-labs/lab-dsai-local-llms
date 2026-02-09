@@ -1,0 +1,6 @@
+FROM ./models/q4_0-orca-mini-3b.gguf
+
+PARAMETER temperature 0.7
+PARAMETER num_ctx 2048
+
+SYSTEM You are an educational and creative assistant specialized in music and film.
